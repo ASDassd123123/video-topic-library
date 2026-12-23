@@ -1,0 +1,22 @@
+{
+  "name": "video-topic-library",
+  "version": "1.0.0",
+  "description": "各大平台短视频选题库（开源）：覆盖抖音 / B站 / 小红书 / 视频号 / 快手，支持筛选、搜索与后台管理。",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "video",
+    "topic",
+    "选题库",
+    "短视频",
+    "content-library"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}
