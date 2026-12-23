@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>各大平台视频选题库</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div>
+        <h1>各大平台视频选题库</h1>
+        <div class="sub">抖音 · B站 · 小红书 · 视频号 · 快手｜按平台、分类、标签筛选与搜索</div>
+      </div>
+      <div class="nav-links">
+        <a href="admin.html">后台管理</a>
+      </div>
+    </div>
+
+    <div class="filters">
+      <label>平台
+        <select id="filter-platform"><option value="">全部平台</option></select>
+      </label>
+      <label>分类
+        <select id="filter-category"><option value="">全部分类</option></select>
+      </label>
+      <label>标签
+        <select id="filter-tag"><option value="">全部标签</option></select>
+      </label>
+      <label>状态
+        <select id="filter-status">
+          <option value="">全部状态</option>
+          <option value="待拍摄">待拍摄</option>
+          <option value="已拍摄">已拍摄</option>
+        </select>
+      </label>
+      <label>关键词
+        <input id="filter-q" type="text" placeholder="搜标题 / 切入点 / 标签" />
+      </label>
+      <button class="btn" id="btn-reset">重置筛选</button>
+    </div>
+
+    <div class="stats" id="stats"></div>
+    <div class="grid" id="topic-grid"></div>
+    <div class="empty" id="empty" style="display:none">没有匹配的选题，换个条件试试。</div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

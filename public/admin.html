@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>选题库 · 后台管理</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div>
+        <h1>选题库 · 后台管理</h1>
+        <div class="sub">新增、编辑、删除选题；改动会实时写入数据文件。</div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">返回前台</a>
+      </div>
+    </div>
+
+    <div style="margin-bottom:16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+      <button class="btn" id="btn-add">＋ 新增选题</button>
+      <span class="stats" id="stats" style="margin:0"></span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>标题</th>
+            <th>平台</th>
+            <th>分类</th>
+            <th>标签</th>
+            <th>状态</th>
+            <th>时长 / 难度</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="topic-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 新增 / 编辑弹窗 -->
+  <div class="modal-mask" id="modal-mask">
+    <div class="modal">
+      <h2 id="modal-title">新增选题</h2>
+      <div class="form-grid">
+        <label class="full">标题
+          <input id="f-title" type="text" placeholder="一句话说清拍什么" />
+        </label>
+        <label>平台（可多选，逗号分隔）
+          <input id="f-platforms" type="text" placeholder="抖音,B站" />
+        </label>
+        <label>分类
+          <select id="f-category"></select>
+        </label>
+        <label>标签（逗号分隔）
+          <input id="f-tags" type="text" placeholder="智能制造,实训" />
+        </label>
+        <label>状态
+          <select id="f-status">
+            <option value="待拍摄">待拍摄</option>
+            <option value="已拍摄">已拍摄</option>
+          </select>
+        </label>
+        <label>建议时长
+          <input id="f-duration" type="text" placeholder="30-60秒" />
+        </label>
+        <label>难度
+          <select id="f-difficulty">
+            <option value="简单">简单</option>
+            <option value="中等">中等</option>
+            <option value="较难">较难</option>
+          </select>
+        </label>
+        <label class="full">选题切入点 / 一句话说明
+          <textarea id="f-summary" placeholder="这个选题从哪里切入，想表达什么"></textarea>
+        </label>
+        <label class="full">建议拍法 / 脚本方向
+          <textarea id="f-angle" placeholder="镜头安排、节奏、旁白或字幕要点"></textarea>
+        </label>
+      </div>
+      <div class="modal-actions">
+        <button class="btn ghost" id="btn-cancel">取消</button>
+        <button class="btn" id="btn-save">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
